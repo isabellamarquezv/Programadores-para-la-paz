@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes de forma estructurada porque así la información llega clara y sin ambigüedades.
+Los datos en JSON permiten que los sistemas automaticen el registro y la clasificación de los reportes.
+Esto ayuda a las comunidades a responder más rápido a problemas como seguridad, servicios públicos o emergencias.
+Además, recibir información estructurada facilita analizar el contenido y tomar decisiones con base en datos.
+Un formato ordenado reduce errores y evita que se pierda información importante.
+También permite integrar reportes desde diferentes canales en una sola plataforma.
+Para los ciudadanos, esto significa que sus reportes son recibidos de forma confiable y pueden ser atendidos mejor.
+Por eso, las tecnologías abiertas que aceptan datos estructurados apoyan la transparencia y la colaboración comunitaria.
