@@ -1,0 +1,8 @@
+Saber usar la terminal es importante porque permite al desarrollador moverse rápidamente entre carpetas y acceder a archivos sin depender solo de interfaces gráficas.
+La terminal facilita crear y organizar directorios, lo que ayuda a mantener el proyecto estructurado y limpio.
+Además, muchos comandos de Git se usan directamente en la terminal, por lo que dominarla mejora el flujo de trabajo y la productividad.
+Con la terminal se pueden repetir tareas con precisión y registrar lo que se hizo de forma clara.
+Esto es especialmente útil cuando se trabaja en equipo, ya que todos pueden seguir comandos estándar.
+También permite resolver problemas con rapidez, como encontrar archivos o ver el estado del repositorio.
+Para un desarrollador, la terminal es una herramienta básica que conecta el proyecto con el sistema operativo.
+Aprender a usarla bien es una base sólida para crear proyectos ordenados y publicar el trabajo correctamente en GitHub.
