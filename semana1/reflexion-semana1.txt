@@ -1,0 +1,8 @@
+El uso responsable de la información en internet es clave para una ciudadanía digital ética y segura.
+Compartir datos verificados ayuda a evitar la desinformación y fortalece la confianza entre las personas.
+La participación ciudadana se apoya en decisiones informadas, donde la información fiable es el punto de partida.
+Git aporta organización técnica al trabajo, permitiendo registrar cambios y colaborar de forma ordenada.
+Usar Git para documentar actividades ayuda a mantener un historial claro de lo que se hizo y por qué.
+Esto conecta la responsabilidad digital con la transparencia en el trabajo en equipo.
+Además, tener archivos bien organizados hace más fácil compartir el proyecto con otros y revisar el avance.
+Finalmente, la disciplina de la ciudadanía digital y el uso de herramientas como Git contribuyen a un trabajo técnico sólido.
