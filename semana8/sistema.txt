@@ -1,0 +1,3 @@
+El comando uname -a muestra información del sistema operativo, el kernel, la arquitectura de hardware y el nombre de la máquina.
+El comando whoami muestra el nombre del usuario que está ejecutando la terminal.
+Conocer esta información es útil al administrar un servidor porque ayuda a identificar el entorno, verificar permisos y asegurarse de que los comandos se ejecutan con el usuario correcto.

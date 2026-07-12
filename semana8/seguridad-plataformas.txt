@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios.
+2. Proteger credenciales y contraseñas con cuidado.
+3. Usar conexiones seguras (HTTPS) para intercambiar información.
+4. Registrar accesos y cambios para tener trazabilidad.
+5. Limitar el acceso a información sensible solo a personas autorizadas.

@@ -1,0 +1,8 @@
+La seguridad digital es importante para proteger plataformas comunitarias porque evita que los datos sensibles sean accesibles por personas no autorizadas.
+Cuando una plataforma es usada por una comunidad, debe garantizar que la información y las credenciales estén bien resguardadas.
+Esto ayuda a mantener la confianza entre los participantes y protege la integridad del servicio.
+Además, si se protege bien el sistema, se reduce el riesgo de ataques o de pérdida de información.
+En plataformas comunitarias, la seguridad también permite que más personas participen sin miedo a exponer sus datos.
+Usar prácticas básicas como contraseñas fuertes y conexiones seguras es clave para cuidar el sistema.
+Una buena seguridad apoya la sostenibilidad de los servicios digitales comunitarios.
+Por eso es fundamental aprender a manejar Linux y la terminal de forma responsable.
