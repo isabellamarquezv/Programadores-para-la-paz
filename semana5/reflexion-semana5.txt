@@ -1,0 +1,8 @@
+Las APIs ayudan a las comunidades porque permiten enviar datos de forma estructurada y confiable.
+Con rutas claras, la información puede llegar a un servidor y organizarse según su tipo.
+Esto facilita que alertas y reportes no se pierdan en conversaciones informales.
+Una API puede recibir avisos de diferentes usuarios y mostrarlos en un mismo lugar para tomar decisiones.
+También sirve para clasificar información y buscarla rápidamente cuando se necesita.
+Para comunidades, esto significa mejores respuestas a emergencias y seguimiento de problemas.
+Además, usar una API hace que los datos puedan ser usados por aplicaciones móviles o sitios web.
+Finalmente, ayuda a que la comunicación sea más eficiente y transparente para todos.

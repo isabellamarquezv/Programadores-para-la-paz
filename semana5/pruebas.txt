@@ -1,0 +1,3 @@
+http://localhost:3000 -> El servidor responde con el texto 'Servidor activo'.
+http://localhost:3000/saludo -> El servidor responde con el texto 'Hola comunidad'.
+http://localhost:3000/mensaje/juan -> El servidor responde con el texto 'Hola juan', usando el nombre pasado en la ruta.

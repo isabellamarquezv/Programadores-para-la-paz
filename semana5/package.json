@@ -1,0 +1,12 @@
+{
+  "name": "semana5",
+  "version": "1.0.0",
+  "description": "Servidor Express para actividad de semana 5",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
