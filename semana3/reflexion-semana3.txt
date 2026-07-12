@@ -1,0 +1,8 @@
+Es importante que los proyectos de software mantengan un registro de cambios con Git porque así se puede ver la historia del trabajo.
+Git permite saber qué se hizo en cada momento y regresar a versiones anteriores si es necesario.
+Esto ayuda a corregir errores sin perder el avance previo.
+La trazabilidad también facilita el trabajo en equipo, porque todos pueden ver los cambios de los demás.
+Con commits claros, el proyecto se vuelve más transparente y fácil de revisar.
+Además, guardar cambios en Git protege el trabajo frente a fallos locales.
+Enviar los cambios a GitHub permite compartir el proyecto y colaborar desde cualquier lugar.
+Así se mantiene un control ordenado y confiable de la evolución del software.
