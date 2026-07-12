@@ -1,0 +1,2 @@
+Al consultar GET /reportes después de registrar reportes, el servidor devuelve un arreglo JSON con la lista de reportes almacenados en memoria.
+Cada elemento incluye id, tipo y descripcion. Si se han registrado dos reportes, la respuesta muestra ambos en la lista.
