@@ -1,0 +1,8 @@
+Una plataforma que promueve participación ciudadana debe tener base de datos para guardar y consultar la información de forma ordenada.
+La autenticación de usuarios ayuda a controlar quién puede acceder y evitar usos indebidos.
+Proteger la información es esencial para cuidar la privacidad de las personas y la confianza de la comunidad.
+Sin protección, los datos sensibles podrían ser usados de forma dañina o compartidos sin permiso.
+La base de datos permite llevar trazabilidad de los registros y apoyar el seguimiento de las causas.
+El login y los permisos mantienen el sistema seguro y organizado.
+Una plataforma bien protegida y trazable ofrece más seguridad a quienes participan.
+Además, ayuda a que el proyecto sea confiable y sostenible a largo plazo.
