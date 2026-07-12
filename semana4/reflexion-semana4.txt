@@ -1,0 +1,8 @@
+Es importante que las comunidades construyan herramientas propias con tecnologías abiertas porque así pueden adaptar la solución a sus necesidades.
+Node.js permite crear aplicaciones accesibles sin depender de licencias costosas.
+Esto fortalece la autonomía y la colaboración dentro de la comunidad.
+Además, las tecnologías abiertas facilitan compartir el conocimiento y mejorar el software en conjunto.
+Un servidor básico con Express puede apoyar procesos de comunicación local y servicios comunitarios.
+Esto también reduce barreras de entrada para iniciativas ciudadanas que requieren soluciones digitales.
+Con herramientas abiertas, se puede construir en forma transparente y sostenible.
+Ello contribuye a que más personas participen y confíen en las herramientas creadas por su propia comunidad.
