@@ -1,0 +1,10 @@
+Tareas prioritarias:
+1. Registrar una incidencia para dejar evidencia del caso.
+2. Recibir una alerta en Telegram para revisar un nuevo reporte.
+
+Son las más importantes porque primero se necesita que el sistema capture y documente los reportes, y luego que el equipo sea notificado para actuar.
+
+Definición de terminado:
+- La tarea funciona correctamente.
+- Fue probada y verificada.
+- Quedó documentada en Git.
