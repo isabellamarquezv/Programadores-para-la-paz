@@ -1,0 +1,19 @@
+Sistema operativo:
+El sistema operativo es el software que controla el hardware y administra recursos como la memoria, el disco y la red.
+Es la base sobre la que se ejecuta el servidor y permite que los procesos funcionen.
+
+Node.js:
+Node.js es el entorno que permite ejecutar JavaScript en el servidor.
+Sirve para correr aplicaciones como la API y gestionar las solicitudes de los usuarios.
+
+Aplicación server.js:
+La aplicación server.js contiene el código de la API que responde a las rutas / y /estado.
+Es el programa que define cómo el servidor debe manejar las peticiones.
+
+Puerto:
+El puerto es el número que identifica un punto de comunicación en el servidor, como 3000.
+El servidor escucha en ese puerto para recibir solicitudes específicas.
+
+Logs:
+Los logs son registros de la actividad del servidor, como mensajes de ejecución y errores.
+Ayudan a monitorear el comportamiento y a encontrar problemas en el servicio.
