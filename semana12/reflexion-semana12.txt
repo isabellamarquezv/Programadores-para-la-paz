@@ -1,0 +1,8 @@
+Durante el curso aprendí a usar la tecnología para fortalecer la participación ciudadana y la organización comunitaria.
+Aprendí que las plataformas pueden facilitar el registro de apoyos, la trazabilidad y la comunicación entre las personas.
+También entendí que es importante usar bases de datos y automatización para que la información sea clara y esté disponible.
+Vi cómo se pueden generar documentos formales a partir de los datos registrados.
+Aprendí a proteger la información sensible y a no publicar datos personales reales.
+Comprendí que herramientas como n8n y Telegram pueden ayudar a notificar a la comunidad sin exponer detalles privados.
+La tecnología debe servir para hacer más fácil la participación y la transparencia.
+Finalmente, la solución comunitaria debe ser simple, responsable y orientada al bien común.

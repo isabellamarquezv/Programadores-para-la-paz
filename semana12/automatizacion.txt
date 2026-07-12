@@ -1,0 +1,5 @@
+Evento: nueva causa creada o nuevo apoyo registrado.
+
+Mensaje: "Nueva petición en 3 clics creada. Revisar apoyo ciudadano en la plataforma."
+
+Información que no debe enviarse: nombres completos de personas, documentos de identidad, teléfonos, direcciones exactas, claves o datos sensibles.
